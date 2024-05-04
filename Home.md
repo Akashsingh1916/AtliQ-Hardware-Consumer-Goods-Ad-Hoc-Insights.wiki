@@ -11,7 +11,7 @@ Now the company wants insights for 10 ad hoc / business requests.
 
 This project is part of the data analytics boot camp at codebasics.
 
-video presentation link - 
+video presentation link - https://www.linkedin.com/posts/akash-singh-dataanalyst_dataanalytics-codebasics-dataanalysis-activity-7192520947080290304-jSIo?utm_source=share&utm_medium=member_desktop
 
 
 ## Data Structure/ Data Modeling and Tools
@@ -95,6 +95,9 @@ Here is the Data Model that I have created in Power BI for the Visualization par
 
 **NOTE-**
 
+Atliq hardware ad-hoc insights presentation pdf - In this file, you will find the presentation
+ad-hoc-requests - In this file, you will find  all the Questions 
+all Ad-hoc SQL Queries - In this file you will find  all the Answers
 
 
 
